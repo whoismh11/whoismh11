@@ -9,7 +9,13 @@ Desktop.ini
 *.swp
 *~
 
-# Temp
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build & Temp
+dist/
 *.tmp
 *.bak
-dist/
+*.log

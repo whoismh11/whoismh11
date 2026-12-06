@@ -1,4 +1,4 @@
-![MH11's Header](assets/header.jpg)
+![Mohammad Hadadpour (MH11) — NaaB Tech Header](assets/header.jpg)
 
 ## ABOUT ME
 
@@ -56,7 +56,7 @@ My focus areas include **Cybersecurity**, **Software & Web Development**, and **
 | Name | Description | Technology |
 | --- | --- | --- |
 | **[ParsVT Requirements Checker](https://github.com/ParsVT/requirements-checker)** | ParsVT CRM server & PHP requirements checker | PHP, HTML, CSS, JS |
-| **[ParsVT Installer](https://github.com/ParsVT/linux-installer)** | ParsVT CRM automated Linux installation and SSL setup script | Bash, Shell, PHP |
+| **[ParsVT Installer](https://github.com/ParsVT/linux-installer)** | ParsVT CRM automated Linux installation and SSL setup script | Bash, PHP |
 
 ### BOT DEVELOPMENT
 

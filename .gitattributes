@@ -1,12 +1,19 @@
 # Keep line endings consistent for text files
+.editorconfig text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.json text eol=lf
 *.md text eol=lf
 *.svg text eol=lf
+*.txt text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
 
 # Treat PDF and image assets as binary
-assets/cv.pdf binary
+*.pdf binary
 *.jpg binary
 *.jpeg binary
 *.png binary
 *.webp binary
+*.gif binary
+*.ico binary
